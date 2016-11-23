@@ -10,7 +10,6 @@ Installation de **Go**
     $ wget https://storage.googleapis.com/golang/go1.6.2.linux-armv6l.tar.gz
     $ sudo tar -C /usr/local -xzf go1.6.2.linux-armv6l.tar.gz
     $ export PATH=$PATH:/usr/local/go/bin
-
     $ sudo apt-get install -y build-essential libgmp3-dev golang
 
 
@@ -38,6 +37,9 @@ Création du fichier **genesis.json**
         "gasLimit": "0xffffffff"
     }
 
+> _A noter : il est possible d'initialiser la blockchain avec des comptes pour lesquels un certain nombre d'ethers est attribué  
+exemple : https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options#init_
+
 
 Initialisation du premier bloc
 
@@ -60,14 +62,14 @@ Lancement du minage
 
 Dans ce cas, il s'agit du premier noeud de la blockchain privée.
 
-Pour récupérer les informations du noeud, nécessaire pour connecter un second noeud, il fautexécuter la commande suivante : 
+Pour récupérer les informations du noeud, nécessaire pour connecter un second noeud, il faut exécuter la commande suivante : 
 
     > admin.nodeInfo.enode
     "enode://265f30d9925bc0c704f6dbd776a86437093e941788d710a068cba63b7bff991ad4361fb93fb5fef4dfac79b5a7852395f3ad572977feab9b1f7026eba0f7970d@[::]:30303?discport=0"
 
 
 ## Ajout d'un second noeud 
-En plus des étapes précédentes, il faut également ajouter le fichier **static-nodes.json**
+En plus des étapes précédentes d'installation du client, il faut également ajouter le fichier **static-nodes.json**
 
     $ nano static-nodes.json
     $ cp static-nodes.json ~/.ethereum/
@@ -78,6 +80,8 @@ Contenu du fichier (avec l'IP du premier noeud)
     "enode://265f30d9925bc0c704f6dbd776a86437093e941788d710a068cba63b7bff991ad4361fb93fb5fef4dfac79b5a7852395f3ad572977feab9b1f7026eba0f7970d@192.168.0.47:30303?discport=0"
     ]
 
+> _l'ajout d'un noeud peut également se faire en ligne de commande via la commande admin.peer()  
+exemple : https://github.com/ethereum/go-ethereum/wiki/Connecting-to-the-network#static-nodes_
 
 # Transactions
 
