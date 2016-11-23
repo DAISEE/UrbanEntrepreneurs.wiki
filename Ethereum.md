@@ -105,37 +105,31 @@ Plusieurs méthodes existent pour coder, déployer et tester un smart contract.
 
 ## Utilisation du compilateur en ligne
 
-* Lien : https://ethereum.github.io/browser-solidity
+Le compilateur en ligne est disponible à l'URL suivante : https://ethereum.github.io/browser-solidity
 
-* Récupération de [Daisee.sol](https://github.com/DAISEE/DzApp/blob/master/smartcontract/daisee.sol) et génération du code (cf. web3 deploy) à partir du compilateur.
+* Récupération de [Daisee.sol](https://github.com/DAISEE/DzApp/blob/master/smartcontract/daisee.sol) et génération du code (cf. web3 deploy) à partir du compilateur.  
+![Online compiler](https://github.com/DAISEE/LIFT-Workshop/blob/master/images/snapshot001.png)
 
-* Copie du code web3 dans la console geth
+* Copie du code web3 dans la console geth  
+![Geth](https://github.com/DAISEE/LIFT-Workshop/blob/master/images/snapshot002.png)  
+Le contrat a été déployé surla Blockchain et possède sa propre adresse.
 
+* Test d'un appel à partir du autre noeud. On utilise l'ABI (Application Binary Interface).  
 
+Récupération du code Interface à partir du compilateur (cf. capture plus haut) et défintion de l'application  
 
-    Le contrat a été ajouté sur la Blockchain
-
-    Contract mined! address: 0xcbf118609b57be92029ee56fa79dc17c38df97cd transactionHash: 0x16c388e7a25dc321c8363b7be343855714d05d3d85b4251a125a9d8a57e5435f
-
-
-* Test d'un appel à partir du autre noeud. On utilise l'ABI (Application Binary Interface).
-
-Récupération du code Interface à partir du compilateur (cf. capture plus haut) et défintion de l'application
-
-    var abi = [{"constant":true,"inputs":[{"name":"","type":"uint256"}],"name":"usagers","outputs":[{"name":"addr","type":"address"},{"name":"nom","type":"string"},{"name":"credit","type":"uint256"},{"name":"achatEDF","type":"uint256"},{"name":"venteEDF","type":"uint256"},{"name":"temps","type":"uint256"}],"type":"function"},{"constant":false,"inputs":[],"name":"nextTime","outputs":[],"type":"function"},{"constant":false,"inputs":[{"name":"name","type":"string"}],"name":"sajouterUsager","outputs":[],"type":"function"},{"constant":true,"inputs":[],"name":"currentTime","outputs":[{"name":"","type":"uint256"}],"type":"function"},{"constant":false,"inputs":[{"name":"consoActuelle","type":"uint256"},{"name":"prodActuelle","type":"uint256"}],"name":"publier","outputs":[],"type":"function"},{"inputs":[],"type":"constructor"}]
-
+     var abi = [{"constant":true,"inputs":[{"name":"","type":"uint256"}],"name":"usagers","outputs":[{"name":"addr","type":"address"},{"name":"nom","type":"string"},{"name":"credit","type":"uint256"},{"name":"achatEDF","type":"uint256"},{"name":"venteEDF","type":"uint256"},{"name":"temps","type":"uint256"}],"type":"function"},{"constant":false,"inputs":[],"name":"nextTime","outputs":[],"type":"function"},{"constant":false,"inputs":[{"name":"name","type":"string"}],"name":"sajouterUsager","outputs":[],"type":"function"},{"constant":true,"inputs":[],"name":"currentTime","outputs":[{"name":"","type":"uint256"}],"type":"function"},{"constant":false,"inputs":[{"name":"consoActuelle","type":"uint256"},{"name":"prodActuelle","type":"uint256"}],"name":"publier","outputs":[],"type":"function"},{"inputs":[],"type":"constructor"}]
 
 Définition de l'adresse du contrat
 
-    var address = 0xcbf118609b57be92029ee56fa79dc17c38df97cd
-
+    var address = "0xcbf118609b57be92029ee56fa79dc17c38df97cd"
 
 Définition de la variable daisee qui correspond au contrat déployé
 
     var daisee = eth.contract(abi).at(address)
 
-
-
+Appel de la fonction `getRate`  
+![Geth](https://github.com/DAISEE/LIFT-Workshop/blob/master/images/snapshot003.png)    
 
 
 # Decentralised applications (DApps)
