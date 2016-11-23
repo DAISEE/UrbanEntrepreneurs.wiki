@@ -8,7 +8,7 @@
     * Smart-contracts  
     * Decentralised applications (DApps)  
 
-* Energy sensor  
+* [Capteur Citizen Watt](https://github.com/DAISEE/LIFT-Workshop/wiki/Capteur-CitizenWatt)
     * CitizenWatt sensor  
     * CitizenWapp application  
   
