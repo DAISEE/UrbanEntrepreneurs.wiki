@@ -79,12 +79,25 @@ Contenu du fichier (avec l'IP du premier noeud)
     [
     "enode://265f30d9925bc0c704f6dbd776a86437093e941788d710a068cba63b7bff991ad4361fb93fb5fef4dfac79b5a7852395f3ad572977feab9b1f7026eba0f7970d@192.168.0.47:30303?discport=0"
     ]
-
+  
+  
 > _l'ajout d'un noeud peut également se faire en ligne de commande via la commande admin.peer()  
 exemple : https://github.com/ethereum/go-ethereum/wiki/Connecting-to-the-network#static-nodes_
-
+  
+  
 # Transactions
 
+## en ligne de commande
+
+    > personal.unlockAccount('0x98181b49bf309364fba5d75ff57d30509b2a24fd')
+    Unlock account 0x98181b49bf309364fba5d75ff57d30509b2a24fd
+    Passphrase: 
+    true
+    > eth.sendTransaction({from: '0x98181b49bf309364fba5d75ff57d30509b2a24fd', to: '0x6d6c84bc62883d6444da5ca0f643e2218f0846c8', value: web3.toWei(1, "ether")})
+    "0x51f915bf140122b8de49a2c8a924917c9b1231c35b19b6df034e68f2e492ab5f"
+
+Un de noeuds doit miner afin que la trasaction soit validée.  
+  
 
 # Smart-contracts
 
