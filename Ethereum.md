@@ -225,5 +225,5 @@ Affichage d'une transaction effectuée sur le noeud du laptop et visualisable su
 http://hypernephelist.com/2016/06/21/a-simple-smart-contract-ui-web3.html  
 https://github.com/tomconte/solarchain-dashboard  
 * Pour en savoir plus sur l'écriture des smart-contracts :
-https://blog.colony.io/writing-upgradeable-contracts-in-solidity-6743f0eecc88#.25uiymqbj
+https://blog.colony.io/writing-upgradeable-contracts-in-solidity-6743f0eecc88#.25uiymqbj  
 https://blog.colony.io/writing-more-robust-smart-contracts-99ad0a11e948#.6o1irq3q5
