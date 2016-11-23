@@ -2,6 +2,9 @@
 Il est associé à un Raspberry Pi sur lequel sont stockées les données et est exécutée l'application CitizenWatt (Python).  
 Les sources ont été légérement adaptées pour une utilisation sur la carte [PINE64+](https://www.pine64.org/), en remplacement du Raspberry Pi.  
   
+![PINE64](https://hackpad-attachments.imgix.net/hackpad.com_CCIvAqntMVV_p.602889_1471790686508_P_20160821_163903_HDR-01.jpeg?fit=max&w=882)
+  
+  
 
 # Sources
 
