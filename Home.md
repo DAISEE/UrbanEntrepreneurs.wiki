@@ -2,6 +2,10 @@
 
 (work in progress)    
   
+* DAISEE  
+    * Prototype  
+    * Energy exchange  
+
 * [Ethereum](https://github.com/DAISEE/LIFT-Workshop/wiki/Ethereum)
     * Installation  
     * Transactions  
@@ -12,6 +16,3 @@
     * CitizenWatt sensor  
     * CitizenWapp application  
   
-* DAISEE  
-    * Prototype  
-    * Energy exchange  
