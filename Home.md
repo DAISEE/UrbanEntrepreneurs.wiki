@@ -1,10 +1,8 @@
-Welcome to the LIFT-Workshop wiki!
+# Welcome to the LIFT-Workshop wiki!
 
-(work in progress)  
+(work in progress)    
   
-  
-  
-* Ethereum
+* [Ethereum](https://github.com/DAISEE/LIFT-Workshop/wiki/Ethereum)
     * Installation  
     * Transactions  
     * Smart-contracts  
