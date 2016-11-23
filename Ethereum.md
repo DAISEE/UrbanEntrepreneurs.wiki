@@ -1,6 +1,9 @@
-# Installation
+Cette page décrit l'installation du client Geth ainsi que la mise en place d'une bloc chaine privée avec Proof-Of-Work et d'une application décentralisée.
 
-Installation de Go
+
+# Installation du client geth
+
+Installation de **Go**
 
     $ mkdir Ethereum
     $ cd Ethereum
@@ -11,7 +14,7 @@ Installation de Go
     $ sudo apt-get install -y build-essential libgmp3-dev golang
 
 
-Installation de geth. 
+Installation de **geth** 
 
     $ git clone https://github.com/ethereum/go-ethereum
     $ cd go-ethereum
@@ -19,9 +22,9 @@ Installation de geth.
     $ export PATH=$PATH:/home/debian/Ethereum/go-ethereum/build/bin
 
 
-# Paramétrage de la blockchain privée. 
+# Paramétrage de la blockchain privée
 
-Création du fichier genesis.json  
+Création du fichier **genesis.json**  
 
     {
         "nonce": "0x0000000000000042",
@@ -54,6 +57,27 @@ Lancement du noeud
 Lancement du minage
 
      > miner.start(1)
+
+Dans ce cas, il s'agit du premier noeud de la blockchain privée.
+
+Pour récupérer les informations du noeud, nécessaire pour connecter un second noeud, il fautexécuter la commande suivante : 
+
+    > admin.nodeInfo.enode
+    "enode://265f30d9925bc0c704f6dbd776a86437093e941788d710a068cba63b7bff991ad4361fb93fb5fef4dfac79b5a7852395f3ad572977feab9b1f7026eba0f7970d@[::]:30303?discport=0"
+
+
+## Ajout d'un second noeud 
+En plus des étapes précédentes, il faut également ajouter le fichier **static-nodes.json**
+
+    $ nano static-nodes.json
+    $ cp static-nodes.json ~/.ethereum/
+
+Contenu du fichier (avec l'IP du premier noeud)
+
+    [
+    "enode://265f30d9925bc0c704f6dbd776a86437093e941788d710a068cba63b7bff991ad4361fb93fb5fef4dfac79b5a7852395f3ad572977feab9b1f7026eba0f7970d@192.168.0.47:30303?discport=0"
+    ]
+
 
 # Transactions
 
