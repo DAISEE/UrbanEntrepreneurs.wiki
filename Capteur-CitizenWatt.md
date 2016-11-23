@@ -1,6 +1,7 @@
-CitizenWatt est un capteur opensource aussi bien sur la partie software et hardware, dont les sources sont disponibles sur [Github](https://github.com/CitoyensCapteurs/CitizenWatt-Base).  
+[CitizenWatt](http://www.citizenwatt.paris/) est un capteur opensource aussi bien sur la partie software et hardware, dont les sources sont disponibles sur [Github](https://github.com/CitoyensCapteurs/CitizenWatt-Base).  
 Il est associé à un Raspberry Pi sur lequel sont stockées les données et est exécutée l'application CitizenWatt (Python).  
-Les sources ont été légérement adaptées pour une installation sur la carte [PINE64+](https://www.pine64.org/), en remplacement du Raspberry Pi.  
+Les sources ont été légérement adaptées pour une utilisation sur la carte [PINE64+](https://www.pine64.org/), en remplacement du Raspberry Pi.  
+  
 
 # Sources
 
@@ -11,16 +12,16 @@ Sketch Arduino Uno : https://github.com/DAISEE/CitizenWatt-ArduinoBase
 Le programme **receive.cpp** a été remplacé par un programme en Python suite à l'ajout de l'Arduino comme intermédiaire.  
 
 # Capteur CitizenWatt 
-
+  
 ![Capteur CitizenWatt](https://github.com/DAISEE/LIFT-Workshop/blob/master/images/citizenwatt.gif)
-
-# Montage Pine64/Arduino  
-
+  
+# Montage Pine64/Arduino   
+  
 Les versions actuelles des différentes distributions Linux disponibles pour le PINE64+ ne supportent pas l'interface SPI, nécessaire à la communication avec le nRF24L01+.
-En attendant la sortie de drivers kernel compatibles, la solution de contournement est d'utiliser un Arduino Uno comme intermédiaire.
-
-`CitizenWatt Sensor (((              ))) nRF24---Arduino---PINE64+`
-
+En attendant la sortie de drivers kernel compatibles, la solution de contournement est d'utiliser un Arduino Uno comme intermédiaire.  
+  
+`CitizenWatt Sensor (((              ))) nRF24---Arduino---PINE64+`  
+  
 **Connexion entre l'Arduino et le Transceiver nRF24**
 
 | nFR24L01+ | Arduino Uno | 
