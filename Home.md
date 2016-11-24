@@ -1,16 +1,17 @@
 # Welcome to the LIFT-Workshop wiki!
+    
+1. [Prototype DAISEE](https://github.com/DAISEE/LIFT-Workshop/wiki/1.-Prototype-DAISEE)  
+    * Objectifs et hypothèses
 
-(work in progress)    
+2. [Brique CitizenWatt](https://github.com/DAISEE/LIFT-Workshop/wiki/2.-Brique-CitizenWatt)
+    * Capteur CitizenWatt   
+    * Application   
   
-* [DAISEE](https://github.com/DAISEE/LIFT-Workshop/wiki/Prototype-DAISEE)  
-
-* [Ethereum](https://github.com/DAISEE/LIFT-Workshop/wiki/Ethereum)
+3. [Brique Ethereum](https://github.com/DAISEE/LIFT-Workshop/wiki/3.-Brique-Ethereum)
     * Installation  
     * Transactions  
     * Smart-contracts  
     * Decentralised applications (DApps)  
 
-* [Capteur Citizen Watt](https://github.com/DAISEE/LIFT-Workshop/wiki/Capteur-CitizenWatt)
-    * CitizenWatt sensor  
-    * CitizenWapp application  
-  
+4. Connexion des briques et échanges d'énergie
+(in progress)
