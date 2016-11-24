@@ -2,9 +2,7 @@
 
 (work in progress)    
   
-* DAISEE  
-    * Prototype  
-    * Energy exchange  
+* [DAISEE](https://github.com/DAISEE/LIFT-Workshop/wiki/Prototype-DAISEE)  
 
 * [Ethereum](https://github.com/DAISEE/LIFT-Workshop/wiki/Ethereum)
     * Installation  
