@@ -1,5 +1,3 @@
-# Welcome to the LIFT-Workshop wiki!
-    
 1. [Prototype DAISEE](https://github.com/DAISEE/LIFT-Workshop/wiki/1.-Prototype-DAISEE)  
     * Objectifs
     * Hypothèses
@@ -12,7 +10,7 @@
     * Installation  
     * Transactions  
     * Smart-contracts  
-    * Decentralised applications (DApps)  
+    * Applications (DApps)  
 
 4. [Échanges d'énergie](https://github.com/DAISEE/LIFT-Workshop/wiki/4.-Connexion-des-briques)  
 (in progress)
