@@ -1,5 +1,4 @@
-1. ++[Prototype DAISEE](https://github.com/DAISEE/LIFT-Workshop/wiki/1.-Prototype-DAISEE)++
- 
+1. [Prototype DAISEE](https://github.com/DAISEE/LIFT-Workshop/wiki/1.-Prototype-DAISEE)
     * Objectifs
     * Hypothèses
 
