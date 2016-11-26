@@ -12,5 +12,5 @@
     * Smart-contracts  
     * Applications (DApps)  
 
-4. [Échanges d'énergie](https://github.com/DAISEE/LIFT-Workshop/wiki/4.-Connexion-des-briques)  
+4. [Connexions des briques](https://github.com/DAISEE/LIFT-Workshop/wiki/4.-Connexion-des-briques)  
 (in progress)
