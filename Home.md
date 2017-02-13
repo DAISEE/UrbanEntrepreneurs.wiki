@@ -13,3 +13,4 @@
     * Applications (DApps)  
 
 4. [Connexions](https://github.com/DAISEE/LIFT-Workshop/wiki/4.-Connexion-des-briques)
+   * Échanges d'énergie   
