@@ -12,5 +12,4 @@
     * Smart-contracts  
     * Applications (DApps)  
 
-4. [Connexions](https://github.com/DAISEE/LIFT-Workshop/wiki/4.-Connexion-des-briques)  
-(in progress)
+4. [Connexions](https://github.com/DAISEE/LIFT-Workshop/wiki/4.-Connexion-des-briques)
